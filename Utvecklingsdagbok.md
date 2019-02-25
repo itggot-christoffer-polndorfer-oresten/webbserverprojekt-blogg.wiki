@@ -4,6 +4,14 @@
 ## Vad ska jag göra nästa gång?
 
 
+# 2019-02-25 (privat)
+## Vad har jag gjort?
+Jag har påbörjat att skriva systemet för inlägg i bloggen, detta innebär att jag har skapat vissa av tables i databasen men inte alla, jag har implementerat funktionen vilket gör att man kan skriva inlägg och sedan visa dem i flödet. 
+## Vilka problem hade jag?
+Mindre problem med syntax igen, satt en rejäl stund med att det var något litet problem med att skapa en lokal variabel för en av slim sidorn. Annars var det inga större problem. 
+## Vad ska jag göra nästa gång?
+Fortsätta på blogginläggen och förhoppningsvis färdigställa den funktionen med att man kan ta bort och redigera också. 
+
 # 2019-02-21 (lektion)
 ## Vad har jag gjort?
 Idag har jag skissat färdigt diagram (typ)... Sedan har jag påbörjat att koda sidan, under lektionens gång färdigställde jag inloggningsystemet, detta innebär att det är möjligt att skapa en profil, logga in och logga ut samt att titta på din profil. 
