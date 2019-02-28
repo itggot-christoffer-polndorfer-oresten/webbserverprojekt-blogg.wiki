@@ -3,6 +3,13 @@
 ## Vilka problem hade jag?
 ## Vad ska jag göra nästa gång?
 
+# 2019-02-28 (lektion)
+## Vad har jag gjort?
+Typ färdigställt inlogg och redigering av profil. 
+## Vilka problem hade jag?
+SQL är inte snäll med syntax....
+## Vad ska jag göra nästa gång?
+Färdigställa redigering av profil och förhoppningsvis färdigställa de funktioner som tar hand om inlägg. 
 
 # 2019-02-25 (privat)
 ## Vad har jag gjort?
