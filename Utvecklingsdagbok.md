@@ -3,6 +3,14 @@
 ## Vilka problem hade jag?
 ## Vad ska jag göra nästa gång?
 
+# 2019-03-07 (lektion)
+## Vad har jag gjort?
+Idag har jag färdigställ profilsystemet vilket innebär att man nu kan skapa, redigera profiler. Jag har även implementerat redigering av inlägg samt påbörjat att implementera funktion för bilder.
+## Vilka problem hade jag?
+Inga större problem, syntaxerror och att jag är en potatis och stavar fel. 
+## Vad ska jag göra nästa gång?
+Färdigställa bloggen, vilket innebär att bli klar med alla delsidor och funktioner. 
+
 # 2019-02-28 (lektion)
 ## Vad har jag gjort?
 Typ färdigställt inlogg och redigering av profil. 
